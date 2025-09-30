@@ -1,0 +1,5 @@
+/home/barenco/Área de Trabalho/Cynggets/build/CMakeFiles/edit_cache.dir
+/home/barenco/Área de Trabalho/Cynggets/build/CMakeFiles/rebuild_cache.dir
+/home/barenco/Área de Trabalho/Cynggets/build/src/CMakeFiles/cynggets_app.dir
+/home/barenco/Área de Trabalho/Cynggets/build/src/CMakeFiles/edit_cache.dir
+/home/barenco/Área de Trabalho/Cynggets/build/src/CMakeFiles/rebuild_cache.dir
