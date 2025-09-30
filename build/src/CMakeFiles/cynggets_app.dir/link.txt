@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/cynggets_app.dir/link.d CMakeFiles/cynggets_app.dir/main.cpp.o -o ../bin/cynggets_app  /usr/lib/x86_64-linux-gnu/libSDL2-2.0.so.0.3200.10 /usr/lib/x86_64-linux-gnu/libsqlite3.so

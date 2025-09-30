@@ -1,0 +1,53 @@
+# ----------------------------------------------------------------------
+# Arquivos de Sistema e IDEs
+# ----------------------------------------------------------------------
+.DS_Store
+*.swp
+*~
+# Logs de debug/build
+*.log
+
+# ----------------------------------------------------------------------
+# CMake e Geração de Build
+# ----------------------------------------------------------------------
+# Diretório de compilação inteiro (onde o 'cmake ..' foi executado)
+/build/
+
+# Arquivos gerados pelo CMake na pasta raiz (se houver)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# ----------------------------------------------------------------------
+# Binários e Objetos de C/C++
+# ----------------------------------------------------------------------
+# Arquivos de objeto e módulos
+*.o
+*.obj
+*.mod
+*.so
+*.dll
+*.dylib
+
+# Binários (Executáveis)
+# Ignora executáveis gerados na raiz (se houver)
+*.exe
+a.out
+
+# Se você manteve a estrutura 'bin/' para executáveis (conforme o último main.cpp)
+# Garante que os executáveis sejam ignorados, mesmo se o 'build/' fosse removido
+/bin/
+
+# ----------------------------------------------------------------------
+# SQLite (Banco de Dados)
+# ----------------------------------------------------------------------
+# Ignora o arquivo do banco de dados gerado em tempo de execução
+cynggets.db
+
+# ----------------------------------------------------------------------
+# Editor/SO Específicos (Opcional, mas recomendado para Pop!_OS/Linux)
+# ----------------------------------------------------------------------
+# Pop!_OS / GNOME temp files
+.Trash-0
+.Trash-1000
